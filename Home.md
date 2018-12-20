@@ -1,0 +1,12 @@
+Welcome to the webbutveckling-projekt-2 wiki!
+
+### 2018-12-20
+Jag har börjat med att skapa en CSS och HTML fil och utgår från mina skisser för att skapa en hemsida.Jag har även forkat och kopplat min VSC till Github. Och även börjat med mobilverisionen av hemsidan, ska även göra en för desktop. Har bara börjat med 1/3 sidor som jag hade tänkt att hemsidan ska ha. Jag har lagt till en backrund och skugga på det. Har en del CSS till att lägga till.
+
+Det blev en seg start i att jag hade problem med att koppla Github med min kod. Vilket tog mycket mer tid än vad jag hade tänkt mig. Jag kände mig även ringrostig i mitt kodande så att få fram en CSS som faktiskt funka var ett prov i sig. 
+
+Nästa gång ska jag fortsätta att koda i CSS för att få första sidan färdigt iallafall. har även tänkt att skapa de egengjorda bilder som jag hade tänkt ha i photoshop. Om jag hinner så ska jag även skapa HTML sidor för de andra 2 sidorna som hemsidan kommer att ha. 
+
+
+
+
