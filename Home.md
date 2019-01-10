@@ -7,6 +7,12 @@ Det blev en seg start i att jag hade problem med att koppla Github med min kod. 
 
 Nästa gång ska jag fortsätta att koda i CSS för att få första sidan färdigt iallafall. har även tänkt att skapa de egengjorda bilder som jag hade tänkt ha i photoshop. Om jag hinner så ska jag även skapa HTML sidor för de andra 2 sidorna som hemsidan kommer att ha. 
 
+### 2019-01-10
+Jag ladda ner Photoshop för att kunna anpassa bilder till min behagelse för att de ska passa in i hemsidan. 
+
+Det tog alldeles för lång tid att ladda ner Photoshop och komma förbi alla Adobes hinder tyvärr. Så jag hann inte göra mycket annat på lektionen än att testa runt med grid 
+
+Nästa gång ska jag se om grid är verkligen så jag vill lösa min hemsida eller om det finns något annat sätt. Jag hoppas att jag kan iallafall bli färdig med första sidan nästa lektion
 
 
 
