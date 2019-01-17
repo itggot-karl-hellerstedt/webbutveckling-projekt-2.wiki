@@ -14,5 +14,12 @@ Det tog alldeles för lång tid att ladda ner Photoshop och komma förbi alla Ad
 
 Nästa gång ska jag se om grid är verkligen så jag vill lösa min hemsida eller om det finns något annat sätt. Jag hoppas att jag kan iallafall bli färdig med första sidan nästa lektion
 
+## 2019-01-17
+Jag fixade min grid vilket var probelmatisk förra lektionen och fixade så att en bild jag ville ha funkade. Jag började även hålla på med photoshop för att skräddary min bild till boxen. 
+
+Jag hade problem tyvärr med kodningen idag samt att uppdatera min github. Så jag kom inte så långt som jag skulle ha viljat och det känns som om jag hamnar efter lite. 
+
+Nästa gång har jag som mål att fixa första sidan och kanske media queria den så att den funkar för alla enheter. 
+
 
 
