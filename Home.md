@@ -21,5 +21,11 @@ Jag hade problem tyvärr med kodningen idag samt att uppdatera min github. Så j
 
 Nästa gång har jag som mål att fixa första sidan och kanske media queria den så att den funkar för alla enheter. 
 
+## 2019-01-24
+Fixade griden så att jag kunde ha mer utrymme att lägga in bilder samt skriva text. Ändrade hur länken ser ut samt kopplade hemsidan med "about" sidan. behandlade bilder i photoshop för att passa till mediaquaries samt så att det inte skulle bli någon "repeat" av bilden. Och har uppdaterat vad jag har pushat upp i Github
+
+Jobbade på väldigt bra idag men jag ligger rätt mycket efter om jag vill bli färdig med allt som jag vill. Så jag får jobba hemma en hel del. 
+
+Nästa gång. GÖR FÄRDIGT ALLT
 
 
