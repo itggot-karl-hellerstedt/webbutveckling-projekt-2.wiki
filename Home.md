@@ -28,7 +28,7 @@ Jobbade på väldigt bra idag men jag ligger rätt mycket efter om jag vill bli 
 
 Nästa gång. GÖR FÄRDIGT ALLT
 
-##2019-01-27
+## 2019-01-27
 Började med andra sidan och hade olika ideer på hur jag skulle göra så jag kunde få det jag ville i min skiss, men jag betsämde mig för att gå utanför mina skisser och använda en helt annan stil än vad jag hade tänkt mig. Först hade jag tänkt een löpande text med rubriker och bilder vid sidan. NO BIGGIE. Men så blev det svårt att få till med gridden som jag tänkte ha så de funka inte. Så jag tog inspiration av läraren med att göra en lista vid sidan och vid klick på en så kommer det upp text. Inte rikitgt färdig blev jag dock. Jag TÄNKTE göra färdigt allt nu. Men så kom jag på att jag vill ha lite sömn innan måndag. SRRY David att jag inte blir färdig i tid men jag var alldeles för seg tyvärr. 
 
 
