@@ -31,4 +31,9 @@ Nästa gång. GÖR FÄRDIGT ALLT
 ## 2019-01-27
 Började med andra sidan och hade olika ideer på hur jag skulle göra så jag kunde få det jag ville i min skiss, men jag betsämde mig för att gå utanför mina skisser och använda en helt annan stil än vad jag hade tänkt mig. Först hade jag tänkt een löpande text med rubriker och bilder vid sidan. NO BIGGIE. Men så blev det svårt att få till med gridden som jag tänkte ha så de funka inte. Så jag tog inspiration av läraren med att göra en lista vid sidan och vid klick på en så kommer det upp text. Inte rikitgt färdig blev jag dock. Jag TÄNKTE göra färdigt allt nu. Men så kom jag på att jag vill ha lite sömn innan måndag. SRRY David att jag inte blir färdig i tid men jag var alldeles för seg tyvärr. 
 
+## 2019-01-28
+Äntligen klar. jag har fixat en javascriptfil som gör att olika rubriker kan synas om man klickar på en speciell box. Samt så har jag fixat dessa texter och även gjort en media quarie för mobilformatet av about.html sidan. Jag pushade upp allt och gjorde en film av där jag förklarar min hemsida. 
+
+Jag hade stira problem med javaskripten. Då jag tror det är en av mina svagare punkter. Men med hjälp av W2Schools så lyckades jag kunna göra en toggle funktion så att display:none kunde läggas på vissa boxar så att de inte syntes. Jag hade även problem med att göra mobilformatet av about.html sidam. Då jag först gjorde desktop och mediaquarie på mobil. Vilket inte är rätt ordning vilket kanske var en av anledningarna till varför den var så svår att göra ändringar i. men med nägra tweaks samt att jag gridda neråt istället för sidan så var den funktionsduglig. Även om jag inte blev helt glad med den.
+MEN NU äR DET FÄRDIGT! JIHU 
 
